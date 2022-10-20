@@ -7,3 +7,10 @@
 
 
  `ex) scene = malloc(sizeof(t_scene));`
+
+
+ return 값은 최대한 단순하게 유지한다. 
+
+ex) ❌`return (vmin(vmult_(light_color, scene->rec.albedo), color3(1, 1, 1)));`
+
+ex) ⭕️ `return (min_light)`
