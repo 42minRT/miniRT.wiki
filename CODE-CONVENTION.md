@@ -18,3 +18,27 @@ ex) ❌`return (vmin(vmult_(light_color, scene->rec.albedo), color3(1, 1, 1)));`
 
 
 ex) ⭕️ `return (min_light)`
+
+---
+
+if else 보다는 early return을 선호한다.
+
+ex) ❌
+```C
+if (___)
+{
+    return (~~~);
+}
+else 
+{
+    return (~~);
+}
+```
+
+
+ex) ⭕️ 
+```C
+if (__)
+    return (~~~);
+return (~~);
+```
