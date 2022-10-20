@@ -3,14 +3,18 @@
 
 ` ex) new_sphere();`
 
+---
+
  malloc앞에 자료형을 붙이지 않는다. 
 
 
  `ex) scene = malloc(sizeof(t_scene));`
 
+---
 
- return 값은 최대한 단순하게 유지한다. 
+ return 값은 가능한 단순하게 유지한다. 
 
 ex) ❌`return (vmin(vmult_(light_color, scene->rec.albedo), color3(1, 1, 1)));`
+
 
 ex) ⭕️ `return (min_light)`
