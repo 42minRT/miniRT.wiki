@@ -7,7 +7,7 @@ foo = new_sphere();
 
 ---
 
-malloc 안에서 길이를 계산할 때, sizeof를 먼저 쓴다. 
+malloc 안에서 크기를 계산할 때, `sizeof`를 먼저 쓴다. 
 
 ex) ❌
 ```C
