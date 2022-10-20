@@ -32,9 +32,14 @@ return (min_light)
 
  함수이름은 동사로 시작한다. 
 
+ex) ❌
+```C
+flag = space_checker();
+```
+
 ex) ⭕️ 
 ```C
-is_space()
+flag = is_space();
 ```
 
 ---
