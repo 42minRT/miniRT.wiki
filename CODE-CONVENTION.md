@@ -17,6 +17,13 @@
 ex) ❌`return (vmin(vmult_(light_color, scene->rec.albedo), color3(1, 1, 1)));`
 
 
+---
+
+ 함수이름은 동사로 시작한다. 
+
+ex) `is_space()`
+
+
 ex) ⭕️ `return (min_light)`
 
 ---
