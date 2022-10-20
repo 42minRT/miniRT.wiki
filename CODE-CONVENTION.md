@@ -55,3 +55,36 @@ return (~~);
 ```
 
 ---
+
+조건문안 부정문을 지양, 긍정문 지향
+
+ex) ❌
+```C
+if (foo != TRUE)
+    return (~~~);
+
+```
+
+
+ex) ⭕️ 
+```C
+if (foo == FALSE)
+    return (~~~);
+```
+
+---
+
+조건문안에 비교하는 값 명시
+ex) ❌
+```C
+if (!foo)
+    return (~~~);
+
+```
+
+
+ex) ⭕️ 
+```C
+if (foo == FALSE)
+    return (~~~);
+```
