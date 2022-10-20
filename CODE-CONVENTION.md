@@ -29,6 +29,7 @@ ex) `is_space()`
 객체를 생성하는 생성자 함수는 객체이름으로 한다.
 
 ex) `new_sphere()`
+
 ---
 
 if else 보다는 early return을 선호한다.
