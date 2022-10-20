@@ -1,34 +1,50 @@
  내부적으로 malloc으로 어떤것을 할당하는 함수는 함수명 앞에 new_를 붙인다.
 
-
-` ex) new_sphere();`
+ex) ⭕️ 
+```C
+foo = new_sphere();
+```
 
 ---
 
  malloc앞에 자료형을 붙이지 않는다. 
 
-
- `ex) scene = malloc(sizeof(t_scene));`
+ex) ⭕️ 
+```C
+scene = malloc(sizeof(t_scene));
+```
 
 ---
 
  return 값은 가능한 단순하게 유지한다. 
 
-ex) ❌`return (vmin(vmult_(light_color, scene->rec.albedo), color3(1, 1, 1)));`
+ex) ❌
+```C
+return (vmin(vmult_(light_color, scene->rec.albedo), color3(1, 1, 1)));
+```
 
-ex) ⭕️ `return (min_light)`
+ex) ⭕️ 
+```C
+return (min_light)
+```
 
 ---
 
  함수이름은 동사로 시작한다. 
 
-ex) `is_space()`
+ex) ⭕️ 
+```C
+is_space()
+```
 
 ---
 
 객체를 생성하는 생성자 함수는 객체이름으로 한다.
 
-ex) `new_sphere()`
+ex) ⭕️ 
+```C
+new_sphere()
+```
 
 ---
 
