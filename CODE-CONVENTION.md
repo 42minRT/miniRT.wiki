@@ -7,6 +7,19 @@ foo = new_sphere();
 
 ---
 
+malloc 안에서 길이를 계산할 때, sizeof를 먼저 쓴다. 
+
+ex) ❌
+```C
+scene = malloc(42 * sizeof(t_scene));
+```
+
+ex) ⭕️ 
+```C
+scene = malloc(sizeof(t_scene) * 42);
+```
+
+---
  malloc앞에 자료형을 붙이지 않는다. 
 
 ex) ⭕️ 
@@ -14,8 +27,8 @@ ex) ⭕️
 scene = malloc(sizeof(t_scene));
 ```
 
----
 
+---
  return 값은 가능한 단순하게 유지한다. 
 
 ex) ❌
