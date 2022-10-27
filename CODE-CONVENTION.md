@@ -205,6 +205,25 @@ free to use it, and happy team project!
 		i++;
 	}
 	```
+3. 전위연사자를 후위연산자보다 선호한다.
+
+	ex) ❌
+	```C
+	while(i < 42)
+	{
+		~~
+		i++;
+	}
+	```
+
+	ex) ⭕️ 
+	```C
+	while(i < 42)
+	{
+		~~
+		++i;
+	}
+	```
 ---
 
 ## 변수선언
